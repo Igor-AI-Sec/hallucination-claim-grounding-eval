@@ -301,3 +301,7 @@ tests/                unit tests for segmenter, checker and corpus store,
 results/results.json  output of the last evaluation run
 reports/evaluation_report.md  narrative write-up of the results
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
